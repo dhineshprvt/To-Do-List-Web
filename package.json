@@ -1,0 +1,9 @@
+{
+  "name": "aerotask",
+  "version": "4.0.0",
+  "description": "Premium glassmorphic To-Do list and productivity workspace.",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}
